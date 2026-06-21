@@ -1,0 +1,15 @@
+CS 360 – Inventory App
+Ben Billings
+This repository contains my completed Inventory App project for CS 360. The main artifact is the full Android Studio project ZIP file, which includes all Java code, XML layouts, the SQLite database helper, the UI design from Project Two, and the final working version of the app. This project shows my ability to build a functional mobile application using user‑centered design and mobile development best practices.
+
+For this course, I created an inventory management app that lets users log in, create an account, add items, update quantities, delete items, and receive SMS alerts when stock levels get low. The goal of the app was to give users a simple and reliable way to track inventory without needing a complicated system or internet connection. The app was designed to meet basic user needs like easy navigation, quick item updates, and clear feedback when actions are completed.
+
+To support these needs, I built several screens: a login screen, a create‑account screen, an inventory list, an add‑item screen, and a permissions screen for SMS alerts. I kept the UI clean and simple so users wouldn’t get confused. Buttons are clearly labeled, layouts are organized, and the flow between screens is straightforward. These designs were successful because they focused on usability and avoided unnecessary complexity.
+
+When coding the app, I approached the process step‑by‑step. I started with the UI layouts, then connected them to the Java code, and finally added the database logic. Breaking the project into smaller parts made it easier to debug and stay organized. I reused patterns from earlier modules, like using SQLite for data storage and RecyclerView for displaying lists. These strategies will help me in future projects because they keep the work manageable and easier to troubleshoot.
+
+To make sure the app worked correctly, I tested it using the Android emulator and checked each feature individually. I tested login, account creation, adding items, updating quantities, deleting items, and the SMS alert system. Testing is important because it reveals issues you don’t always notice while coding. For example, I found that the database needed to be reset after schema changes, and I caught a few crashes caused by missing activity registrations in the manifest.
+
+Throughout the full design and development process, I had to adjust my approach several times. One challenge was making sure all the screens connected smoothly while keeping the app stable. Another challenge was getting the database and RecyclerView to update correctly after each action. Solving these problems helped me understand how the different parts of an Android app work together.
+
+One part of the app where I feel I demonstrated strong skills was the inventory management system. Getting the CRUD operations to work smoothly with SQLite and the RecyclerView showed that I understand how to build functional, user‑centered features. It also showed that I can take a UI design and turn it into a working product. Overall, this project helped me grow as a developer and gave me a solid artifact to include in my portfolio.
